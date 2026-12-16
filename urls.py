@@ -24,6 +24,8 @@ from polls import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    # path("<x>", views.test ),
+    path("user/<y>", views.dy),
     path("", views.index1),
     path("index1/", views.index1),
     path("index2/", views.index2),
