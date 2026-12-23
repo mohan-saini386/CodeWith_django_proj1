@@ -20,6 +20,7 @@ from django.urls import path
 # from polls.views import index1, index2, index3,index4
             #   and 
 from polls import views
+from course import views as course_view
 
 
 urlpatterns = [
@@ -33,9 +34,16 @@ urlpatterns = [
     # path("index4/", views.index4),
 
      
-    path ("" , views.home, name="home"),
+    # path ("" , views.home, name="home"),
+    # path ("about/", views.about, name="about"),
+    # path('contact/', views.contact, name='contact'),
+
+
+    path ("", views.Home, name="Home"),
     path ("about/", views.about, name="about"),
-    path('contact/', views.contact, name='contact'),
+    path ("contact/", views.contact, name="contact"),
+    path("course/", course_view.show_info, name="show_info"),
+    path ("test/", course_view.testing_vars, name="testing_vars" )
 
 
 
